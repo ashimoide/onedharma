@@ -29,7 +29,3 @@ you make.
 
 The page design, code, and graphics are (c) Dharma Map and are not covered by this
 license.
-
-## Credit
-
-Dharma Map - <https://onedharma.pages.dev/>
