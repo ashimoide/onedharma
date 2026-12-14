@@ -793,36 +793,12 @@ political dominance comes in the 17th century).
 
 > **MONGOLIA: THE ONE PLACE VAJRAYĀNA RULED EVERYWHERE**
 >
-> In
->
-> **1578**
->
-> Mongol ruler
->
-> **Altan Khan**
->
-> invited the Gelug master
->
-> **Sonam Gyatso**
->
-> to a summit
-> and conferred on him the title
->
-> **"Dalai Lama"**
->
-> (which he then applied retroactively to his two
+> In **1578** Mongol ruler **Altan Khan** invited the Gelug master **Sonam Gyatso** to a summit
+> and conferred on him the title **"Dalai Lama"** (which he then applied retroactively to his two
 > predecessors, naming the lineage). For the next three and a half centuries Tibetan Buddhism was the
 > state ideology of an entire society, Mongols staffed Gelug institutions across Asia, and the tradition's
-> most powerful patrons were its steppe protectors. Then the communist purges of the
->
-> **1930s**
->
-> nearly
-> annihilated it: monasteries destroyed, clergy killed. A revival since
->
-> **1990**
->
-> has rebuilt hundreds
+> most powerful patrons were its steppe protectors. Then the communist purges of the **1930s** nearly
+> annihilated it: monasteries destroyed, clergy killed. A revival since **1990** has rebuilt hundreds
 > of monasteries.
 
 ---
