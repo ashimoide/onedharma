@@ -1,8 +1,8 @@
 # One Dharma, Many Vehicles
 
-The text of [onedharma.pages.dev](https://onedharma.pages.dev/): a guide to how the
-Buddhist traditions began, how the schools formed, what each one emphasizes, and how
-the core ideas changed over 2,500 years.
+The text of the website [Dharma Map - One Dharma](https://onedharma.pages.dev/): a 
+guide to how the Buddhist traditions began, how the schools formed, what each one 
+emphasizes, and how the core ideas changed over 2,500 years.
 
 This repository holds only the written text, so it is easy to find, quote, and reuse.
 The interactive version, with the charts, timelines, and maps, is on the web page.
