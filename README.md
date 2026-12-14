@@ -16,15 +16,16 @@ formed (Theravāda, Mahāyāna, Madhyamaka and Yogācāra, Tibet, East Asia, the
 West), and ends with two chapters that bring the tradition up to the present: gender
 and sexuality, then AI, *mettā*, and machines. Where the page has charts, timelines,
 and interactive panels, the text sets them out in writing beneath the sections that
-introduce them, and the page's license note appears at the end. The live page is the
-canonical version; this repository is its text mirror.
+introduce them, and the page's license note appears at the end. This repository is the
+text mirror of the live page.
 
 ## License
 
 The text is released under the
 [Creative Commons Attribution 4.0 International license (CC BY 4.0)](LICENSE).
 Reuse it for any purpose, including commercially, as long as you credit
-**Dharma Map**, link to the license, and note any changes you make.
+**Dharma Map https://onedharma.pages.dev/**, link to the license, and note any changes
+you make.
 
 The page design, code, and graphics are (c) Dharma Map and are not covered by this
 license.
